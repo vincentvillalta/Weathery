@@ -1,4 +1,4 @@
-# WeatherDemo
+# Weathery
 
 A modern iOS weather app built with SwiftUI showcasing a redux architecture patterns and best practices. This project demonstrates my approach to building scalable, maintainable mobile applications using Redux-inspired state management and clean architecture principles.
 
@@ -68,7 +68,7 @@ static let openWeatherMapAPIKey = "your_openweathermap_key"
 Get your free API keys from:
 - [OpenWeatherMap](https://openweathermap.org/api)
 
-## 🏛️ Project Structure
+## Project Structure
 
 ```
 Weathery/
@@ -103,7 +103,7 @@ Weathery/
         └── ViewModel/            # Settings view models
 ```
 
-## 🎯 Design Decisions
+## Design Decisions
 
 ### Redux Architecture Choice
 
